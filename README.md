@@ -207,9 +207,9 @@ If you reference this work in academic or professional contexts:
 ```bibtex
 @book{ai_life_well_lived_2025,
   title     = {The Art of a Life Well Lived: An AI-Synthesized, Evidence-Based Guide to Human Flourishing},
-  author    = {AI-Human Collaborative Authorship},
-  year      = {2025},
-  url       = {https://github.com/anthropics/the-art-of-a-life-well-lived},
+  author    = {Liqiang Xiao, Claude},
+  year      = {2026},
+  url       = {https://github.com/lqxiao/winning-life},
   note      = {Open-source, bilingual (English/Chinese), continuously updated}
 }
 ```
