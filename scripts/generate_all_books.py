@@ -9,50 +9,69 @@ import re
 
 # Book metadata: (dir_name, en_title, zh_title, en_subtitle, zh_subtitle)
 BOOKS = [
-    ("book01_health", "The Science of Health & Longevity", "健康与长寿的科学",
+    ("book01_health",
+     "AI Teaches You How to Stay Healthy & Live Long", "AI教你保持健康与长寿",
      "Evidence-Based Protocols for Living Long and Well", "基于证据的长寿与健康生活方案"),
-    ("book02_learning", "The Science of Learning", "学习的科学",
+    ("book02_learning",
+     "AI Teaches You How to Learn Anything Fast", "AI教你快速学会任何东西",
      "How to Master Anything", "如何精通一切"),
-    ("book03_parenting", "The Art & Science of Parenting", "育儿的艺术与科学",
+    ("book03_parenting",
+     "AI Teaches You How to Raise Great Kids", "AI教你培养优秀的孩子",
      "An Evidence-Based Guide to Raising Thriving Children", "基于证据的养育指南"),
-    ("book04_marriage", "The Science of Love", "爱的科学",
+    ("book04_marriage",
+     "AI Teaches You How to Build Lasting Love", "AI教你经营持久的爱",
      "Marriage & Intimate Relationships", "婚姻与亲密关系"),
-    ("book05_career", "Career Strategy", "职业策略",
+    ("book05_career",
+     "AI Teaches You How to Win at Your Career", "AI教你赢在职场",
      "The Unwritten Rules of Professional Success", "没人告诉你的职场规则"),
-    ("book06_wealth", "The Architecture of Wealth", "财富的建筑学",
+    ("book06_wealth",
+     "AI Teaches You How to Build Real Wealth", "AI教你积累真正的财富",
      "A Practical Guide to Financial Independence", "财务自由实用指南"),
-    ("book07_psychology", "Clear Thinking", "清醒思考",
+    ("book07_psychology",
+     "AI Teaches You How to Think Clearly", "AI教你清醒思考",
      "Psychology, Biases & Decision-Making", "心理学、偏见与决策"),
-    ("book08_social", "Social Intelligence", "社交智慧",
+    ("book08_social",
+     "AI Teaches You How to Master Social Skills", "AI教你掌握社交技能",
      "Understanding People & Building Connections", "理解人性与建立关系"),
-    ("book09_productivity", "The Productivity System", "效率系统",
+    ("book09_productivity",
+     "AI Teaches You How to Get More Done", "AI教你高效做事",
      "Time, Energy & Focus", "时间、精力与专注"),
-    ("book10_philosophy", "The Examined Life", "经过审视的人生",
+    ("book10_philosophy",
+     "AI Teaches You How to Live with Wisdom", "AI教你智慧地生活",
      "Philosophy & Wisdom for the Modern World", "现代世界的哲学与智慧"),
 ]
 
-SERIES_LABEL_EN = "The Winning Life Series"
-SERIES_LABEL_ZH = "赢在人生系列"
+SERIES_LABEL_EN = "AI Teaches You How to Win at Life"
+SERIES_LABEL_ZH = "AI教你赢在人生"
 
 
 def extract_toc(md_content, lang='en'):
-    """Extract headings from markdown to build a TOC."""
+    """Extract headings from markdown to build a TOC.
+
+    Handles books that use either # or ## for chapter headings.
+    Skips the first H1 (book title) and the first H2 (subtitle).
+    """
     lines = md_content.split('\n')
     toc_entries = []
-    chapter_num = 0
+    first_h1_seen = False
+    first_h2_seen = False
 
     for line in lines:
         line = line.strip()
         if line.startswith('# ') and not line.startswith('## '):
+            if not first_h1_seen:
+                first_h1_seen = True
+                continue  # skip book title
             title = line[2:].strip()
             slug = re.sub(r'[^a-zA-Z0-9\u4e00-\u9fff]+', '-', title).strip('-').lower()
-            toc_entries.append({
-                'level': 1,
-                'title': title,
-                'slug': slug,
-                'num': chapter_num
-            })
-            chapter_num += 1
+            toc_entries.append({'level': 1, 'title': title, 'slug': slug})
+        elif line.startswith('## ') and not line.startswith('### '):
+            if not first_h2_seen:
+                first_h2_seen = True
+                continue  # skip subtitle
+            title = line[3:].strip()
+            slug = re.sub(r'[^a-zA-Z0-9\u4e00-\u9fff]+', '-', title).strip('-').lower()
+            toc_entries.append({'level': 2, 'title': title, 'slug': slug})
 
     return toc_entries
 
@@ -74,11 +93,8 @@ def md_to_pdf(md_path, pdf_path, lang='en', title_en='', title_zh='', subtitle_e
     with open(md_path, 'r', encoding='utf-8') as f:
         md_content = f.read()
 
-    # Extract TOC from the actual content (skip first H1 which is the book title)
+    # Extract TOC from the actual content
     toc_entries = extract_toc(md_content, lang)
-    # Skip the first entry if it's the book title
-    if toc_entries and toc_entries[0]['num'] == 0:
-        toc_entries = toc_entries[1:]
     toc_html = build_toc_html(toc_entries, lang)
 
     # Convert markdown to HTML
@@ -244,6 +260,15 @@ def md_to_pdf(md_path, pdf_path, lang='en', title_en='', title_zh='', subtitle_e
     font-family: {font_family};
     font-size: 11.5pt;
     color: #2c3e50;
+    font-weight: bold;
+}}
+.toc-entry.level-2 {{
+    padding-left: 20pt;
+}}
+.toc-entry.level-2 .toc-text {{
+    font-family: {font_family};
+    font-size: 10.5pt;
+    color: #4a6274;
     font-weight: normal;
 }}
 
