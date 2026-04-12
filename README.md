@@ -1,229 +1,200 @@
 <div align="center">
 
-# 📖 The Art of a Life Well Lived
+# AI Teaches You How to Win at Life
 
-### *The First Open-Source, AI-Synthesized Life Manual Grounded in Empirical Science*
+### *10 Books Where AI Teaches You What Actually Works — No Fluff, Just Protocols*
 
-**An evidence-based guide to human flourishing — integrating 2,500 years of philosophical wisdom with modern psychology, neuroscience, and behavioral economics into one actionable operating system for life.**
+**AI has read thousands of research papers, textbooks, and wisdom traditions so you don't have to. Each book in this series starts with "AI Teaches You How to..." — because that's exactly what it does: teach you the evidence-based protocols, real numbers, and actionable frameworks that work.**
 
-[![English PDF](https://img.shields.io/badge/📄_English-Download_PDF-blue?style=for-the-badge)](./The_Art_of_a_Life_Well_Lived_EN.pdf)
-[![Chinese PDF](https://img.shields.io/badge/📄_中文版-下载PDF-red?style=for-the-badge)](./The_Art_of_a_Life_Well_Lived_ZH.pdf)
+不是鸡汤，而是切实的可以实操、可以帮助到人的知识。每本书都以"AI教你"开头——因为这就是它做的事：AI 帮你读完了数千篇论文和经典著作，把真正有用的东西直接教给你。
+
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey?style=for-the-badge)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Words](https://img.shields.io/badge/Words-10,000+-green?style=for-the-badge)](#)
+[![Books](https://img.shields.io/badge/Books-10-blue?style=for-the-badge)](#the-10-books)
+[![Languages](https://img.shields.io/badge/Languages-EN_|_中文-green?style=for-the-badge)](#downloads)
+[![Format](https://img.shields.io/badge/Format-PDF_|_EPUB-orange?style=for-the-badge)](#downloads)
 
 </div>
 
 ---
 
-## Why This Book Exists
+## The Idea: AI as Your Teacher
 
-We live in a paradox. Humanity has never been richer, more connected, or more informed — yet rates of depression, anxiety, loneliness, and existential dissatisfaction continue to climb. The knowledge required to live a happy, successful, and meaningful life is not secret. It exists — scattered across ancient Stoic texts, Buddhist sutras, Confucian classics, modern psychology labs, behavioral economics papers, and the quiet wisdom of people who lived beautifully without writing a word.
+Humanity's best knowledge about how to live well is scattered across thousands of books, papers, and traditions — in different languages, different disciplines, different centuries. No single person can read it all.
 
-**The problem has never been access to wisdom. The problem is synthesis.**
+**But AI can. And now it teaches you directly.**
 
-No single human can read all of Aristotle, the Buddha, Seneca, Zhuangzi, Kahneman, Seligman, Csikszentmihalyi, Gottman, Dweck, Clear, Newport, Frankl, Epictetus, and Deci & Ryan — then distill it all into a coherent, practical framework for daily living. But an AI, trained on the breadth of human knowledge, working in collaboration with a human editor, can attempt exactly that.
+```
+Thousands of research papers     ──→  AI learns everything  ──→  AI teaches YOU
+  Psychology, neuroscience,                                       10 books.
+  economics, philosophy,                                          No jargon.
+  medicine, education...                                          Just what works.
+```
 
-**This book is that attempt.**
+**The result: 10 "AI Teaches You How to..." books** — not motivational quotes, but evidence-based protocols with specific numbers, templates, scripts, and step-by-step instructions. Each book is a direct lesson from AI to you.
 
 ---
 
-## What Makes This Different
+## The 10 Books
 
-| Dimension | Typical Self-Help Book | This Book |
+| # | EN | 中文 |
+|---|----|----|
+| 1 | AI Teaches You How to Stay Healthy & Live Long | AI教你保持健康与长寿 |
+| 2 | AI Teaches You How to Learn Anything Fast | AI教你快速学会任何东西 |
+| 3 | AI Teaches You How to Raise Great Kids | AI教你培养优秀的孩子 |
+| 4 | AI Teaches You How to Build Lasting Love | AI教你经营持久的爱 |
+| 5 | AI Teaches You How to Win at Your Career | AI教你赢在职场 |
+| 6 | AI Teaches You How to Build Real Wealth | AI教你积累真正的财富 |
+| 7 | AI Teaches You How to Think Clearly | AI教你清醒思考 |
+| 8 | AI Teaches You How to Master Social Skills | AI教你掌握社交技能 |
+| 9 | AI Teaches You How to Get More Done | AI教你高效做事 |
+| 10 | AI Teaches You How to Live with Wisdom | AI教你智慧地生活 |
+
+---
+
+## What's Inside (Not Chicken Soup)
+
+Every book contains **specific, actionable content** — not vague inspiration:
+
+- **Book 1 (Health):** Exact exercise programs with sets/reps, protein targets in g/kg, sleep temperature in °F, supplement evidence tables
+- **Book 2 (Learning):** Anki settings (graduation interval: 1 day, easy: 4 days, 20 new cards/day), SQ3R method, 12-month language learning plan
+- **Book 3 (Parenting):** Gottman's 5-step emotion coaching, tantrum scripts by age, screen time limits by AAP guidelines
+- **Book 4 (Marriage):** Gottman's Four Horsemen with antidotes, NVC dialogue scripts, monthly financial date template
+- **Book 5 (Career):** 20 behavioral interview questions with frameworks, salary negotiation scripts, power-mapping methodology
+- **Book 6 (Wealth):** Compound interest math with real numbers, index fund allocation by age, emergency fund sizing
+- **Book 7 (Psychology):** Bayesian probability calculations, debiasing techniques for each cognitive bias, decision journal template
+- **Book 8 (Social):** Conversation scripts for different scenarios, Dunbar's numbers applied, conflict resolution dialogues
+- **Book 9 (Productivity):** Time-blocking templates, GTD setup with Todoist config, 8-week habit protocol
+- **Book 10 (Philosophy):** 12-week meditation program, Stoic daily exercises, personal philosophy statement template
+
+---
+
+## Why AI-Generated Books?
+
+| | Traditional Self-Help | "AI Teaches You How to..." |
 |---|---|---|
-| **Source** | One author's personal experience | Systematic synthesis across 50+ researchers, 6+ philosophical traditions |
-| **Approach** | Anecdotal → generalized advice | Evidence-based → actionable protocols |
-| **Scope** | Single topic (money OR health OR mindset) | **Integrated life system** — all domains, all interactions |
-| **Bias** | Cultural, generational, survivorship bias | Cross-civilizational: Western + Eastern + empirical |
-| **Accessibility** | $15–30, one language | **Free, open-source, bilingual (EN/中文)** |
-| **Updatable** | Fixed at publication | Living document — continuously improved |
+| **Source** | One author's opinion | Synthesis of 500+ researchers across all disciplines |
+| **Content** | "Believe in yourself!" | "Here's the exact protocol, with the research citation" |
+| **Scope** | One topic per book | 10 books covering every major life domain |
+| **Bias** | One culture, one perspective | East + West, ancient + modern, science + practice |
+| **Cost** | $15-30 per book | **Free and open source** |
+| **Languages** | Usually one | **English + Chinese, culturally adapted** |
+| **Format** | Print only | **PDF + EPUB (Kindle)** |
+
+### The AI Advantage
+
+A human author writing about marriage hasn't necessarily read the neuroscience of attachment, the economics of household finance, AND the cross-cultural research on family systems. **AI holds all of it in working memory simultaneously** and synthesizes across domains — producing connections no single specialist would make. That's why each book is framed as AI teaching you directly: it's not one expert's opinion, it's the synthesis of all experts.
+
+But AI alone isn't enough. A human editor ensures every piece of advice passes the test: *"Would this actually help someone at 3am with a real problem?"*
 
 ---
 
-## 📚 Table of Contents
+## Downloads
 
-| # | Chapter | Core Question |
-|---|---------|--------------|
-| — | **Preface** | *Why does this book need to exist?* |
-| 0 | **The Two Questions Everyone Asks** | *What do "happiness" and "success" actually mean?* |
-| 1 | **Know Thyself** | *Who am I — really?* |
-| 2 | **The Architecture of Happiness** | *What are the structural pillars of lasting well-being?* |
-| 3 | **Redefining Success** | *How do I escape society's broken scorecard?* |
-| 4 | **The Mind** | *How do I master my own thinking?* |
-| 5 | **Relationships** | *How do I build and sustain deep human connection?* |
-| 6 | **Work, Purpose & Meaning** | *How do I find work that matters?* |
-| 7 | **Money** | *How do I build financial security without losing my soul?* |
-| 8 | **Health** | *What does the evidence actually say about living long and well?* |
-| 9 | **The Art of Decision-Making** | *How do I make better choices under uncertainty?* |
-| 10 | **Resilience** | *How do I survive — and grow from — the worst moments?* |
-| 11 | **Time** | *How do I spend my only non-renewable resource wisely?* |
-| 12 | **The Examined Life** | *What daily systems keep me growing for decades?* |
-| — | **Epilogue: A Letter to the Reader** | *Now what?* |
+### PDF (for reading on computer/tablet/print)
 
----
+| # | English | 中文 |
+|---|---------|------|
+| 1 | [Stay Healthy & Live Long](./AI%20Teaches%20You%20How%20to%20Stay%20Healthy%20and%20Live%20Long%20%28EN%29.pdf) | [保持健康与长寿](./AI教你保持健康与长寿.pdf) |
+| 2 | [Learn Anything Fast](./AI%20Teaches%20You%20How%20to%20Learn%20Anything%20Fast%20%28EN%29.pdf) | [快速学会任何东西](./AI教你快速学会任何东西.pdf) |
+| 3 | [Raise Great Kids](./AI%20Teaches%20You%20How%20to%20Raise%20Great%20Kids%20%28EN%29.pdf) | [培养优秀的孩子](./AI教你培养优秀的孩子.pdf) |
+| 4 | [Build Lasting Love](./AI%20Teaches%20You%20How%20to%20Build%20Lasting%20Love%20%28EN%29.pdf) | [经营持久的爱](./AI教你经营持久的爱.pdf) |
+| 5 | [Win at Your Career](./AI%20Teaches%20You%20How%20to%20Win%20at%20Your%20Career%20%28EN%29.pdf) | [赢在职场](./AI教你赢在职场.pdf) |
+| 6 | [Build Real Wealth](./AI%20Teaches%20You%20How%20to%20Build%20Real%20Wealth%20%28EN%29.pdf) | [积累真正的财富](./AI教你积累真正的财富.pdf) |
+| 7 | [Think Clearly](./AI%20Teaches%20You%20How%20to%20Think%20Clearly%20%28EN%29.pdf) | [清醒思考](./AI教你清醒思考.pdf) |
+| 8 | [Master Social Skills](./AI%20Teaches%20You%20How%20to%20Master%20Social%20Skills%20%28EN%29.pdf) | [掌握社交技能](./AI教你掌握社交技能.pdf) |
+| 9 | [Get More Done](./AI%20Teaches%20You%20How%20to%20Get%20More%20Done%20%28EN%29.pdf) | [高效做事](./AI教你高效做事.pdf) |
+| 10 | [Live with Wisdom](./AI%20Teaches%20You%20How%20to%20Live%20with%20Wisdom%20%28EN%29.pdf) | [智慧地生活](./AI教你智慧地生活.pdf) |
 
-## 🧠 Intellectual Foundations
+### EPUB (for Kindle / e-readers)
 
-This book synthesizes research and wisdom from:
+| # | English | 中文 |
+|---|---------|------|
+| 1 | [Book01_health_EN.epub](./output/Book01_health_EN.epub) | [Book01_health_ZH.epub](./output/Book01_health_ZH.epub) |
+| 2 | [Book02_learning_EN.epub](./output/Book02_learning_EN.epub) | [Book02_learning_ZH.epub](./output/Book02_learning_ZH.epub) |
+| 3 | [Book03_parenting_EN.epub](./output/Book03_parenting_EN.epub) | [Book03_parenting_ZH.epub](./output/Book03_parenting_ZH.epub) |
+| 4 | [Book04_marriage_EN.epub](./output/Book04_marriage_EN.epub) | [Book04_marriage_ZH.epub](./output/Book04_marriage_ZH.epub) |
+| 5 | [Book05_career_EN.epub](./output/Book05_career_EN.epub) | [Book05_career_ZH.epub](./output/Book05_career_ZH.epub) |
+| 6 | [Book06_wealth_EN.epub](./output/Book06_wealth_EN.epub) | [Book06_wealth_ZH.epub](./output/Book06_wealth_ZH.epub) |
+| 7 | [Book07_psychology_EN.epub](./output/Book07_psychology_EN.epub) | [Book07_psychology_ZH.epub](./output/Book07_psychology_ZH.epub) |
+| 8 | [Book08_social_EN.epub](./output/Book08_social_EN.epub) | [Book08_social_ZH.epub](./output/Book08_social_ZH.epub) |
+| 9 | [Book09_productivity_EN.epub](./output/Book09_productivity_EN.epub) | [Book09_productivity_ZH.epub](./output/Book09_productivity_ZH.epub) |
+| 10 | [Book10_philosophy_EN.epub](./output/Book10_philosophy_EN.epub) | [Book10_philosophy_ZH.epub](./output/Book10_philosophy_ZH.epub) |
 
-**Philosophy & Wisdom Traditions**
-- **Aristotelian Ethics** — *eudaimonia*, virtue as activity, the golden mean
-- **Stoicism** (Epictetus, Seneca, Marcus Aurelius) — dichotomy of control, *amor fati*
-- **Buddhism** — *sukha*, impermanence, equanimity, mindfulness
-- **Confucianism** — *le* (乐), relational harmony, self-cultivation
-- **Daoism** (Zhuangzi) — *xiaoyao* (逍遥), wu-wei, naturalness
-- **Existentialism** (Frankl, Camus) — meaning-making, radical responsibility
-
-**Empirical Psychology & Neuroscience**
-- **Positive Psychology** — Seligman (PERMA), Lyubomirsky (happiness equation), Fredrickson (broaden-and-build)
-- **Flow Theory** — Csikszentmihalyi
-- **Self-Determination Theory** — Deci & Ryan (autonomy, competence, relatedness)
-- **Growth Mindset** — Dweck
-- **Grit & Resilience** — Duckworth, Bonanno, Tedeschi & Calhoun (post-traumatic growth)
-- **Relationship Science** — Gottman (Four Horsemen), Neff (self-compassion), Brown (vulnerability)
-- **Cognitive Behavioral Therapy** — Beck, Ellis (cognitive distortions, ABCDE model)
-- **Narrative Psychology** — McAdams (life story, redemptive narratives)
-
-**Behavioral Economics & Decision Science**
-- **Prospect Theory** — Kahneman & Tversky
-- **Paradox of Choice** — Schwartz
-- **Hedonic Adaptation** — Brickman & Campbell
-- **Nudge Theory** — Thaler & Sunstein
-
-**Applied Frameworks**
-- **Habit Systems** — Clear (*Atomic Habits*)
-- **Deep Work & Digital Minimalism** — Newport
-- **Life Design** — Burnett & Evans (Stanford)
-- **Ikigai** — Japanese concept of life purpose
+> **Kindle tip:** Kindle (2022+) reads EPUB natively. For older Kindles, use [Calibre](https://calibre-ebook.com/) to convert: `ebook-convert book.epub book.mobi`
 
 ---
 
-## 🔬 Methodology: How an AI Writes a Life Manual
+## Bilingual: Not Just Translated
 
-This project explores a novel question in the AI + humanities space:
+The Chinese editions are not mechanical translations. They are **culturally adapted**:
 
-> **Can a large language model, trained on the breadth of human knowledge, synthesize a genuinely useful guide to living well — one that no single human author could produce alone?**
+- **Health:** References 三甲医院, 体检 system, Chinese dietary traditions, 简单心理/壹心理 platforms
+- **Career:** Addresses 体制内 vs 外, 考公, 996, 35岁危机, 内卷, 面子 dynamics
+- **Wealth:** Uses Chinese financial instruments (沪深300 ETF, 公积金, 个人养老金), addresses 彩礼, P2P fraud
+- **Parenting:** Covers 隔代育儿, 鸡娃, 高考压力, 学区房, 减负
+- **Marriage:** Discusses 门当户对, 婆媳关系, 催婚, 原生家庭
+- **Philosophy:** Deep treatment of 儒释道 with original text citations (《论语》《道德经》《庄子》《心经》)
 
-### The Process
+---
 
-```
-┌─────────────────────────────────────────────────────┐
-│  1. KNOWLEDGE SYNTHESIS                              │
-│     AI ingests cross-disciplinary research:          │
-│     philosophy, psychology, neuroscience,            │
-│     economics, wisdom traditions (East + West)       │
-├─────────────────────────────────────────────────────┤
-│  2. STRUCTURAL DESIGN                                │
-│     Human-AI collaboration on chapter architecture,  │
-│     ensuring coverage of all life domains            │
-├─────────────────────────────────────────────────────┤
-│  3. CONTENT GENERATION                               │
-│     AI drafts each chapter, grounding claims in      │
-│     named researchers and specific findings          │
-├─────────────────────────────────────────────────────┤
-│  4. CRITICAL REVIEW                                  │
-│     Human editor challenges: "Is this actionable?    │
-│     Is this honest? Would this help someone at 3am?" │
-├─────────────────────────────────────────────────────┤
-│  5. ITERATIVE REFINEMENT                             │
-│     Multiple revision cycles: philosophy → playbook  │
-│     Adding practical protocols, not just principles  │
-├─────────────────────────────────────────────────────┤
-│  6. BILINGUAL OUTPUT                                 │
-│     Full translation to Chinese (中文) with           │
-│     culturally appropriate adaptation, not just      │
-│     word-for-word translation                        │
-└─────────────────────────────────────────────────────┘
+## Build From Source
+
+```bash
+# Install dependencies
+pip3 install markdown weasyprint ebooklib
+
+# Generate all PDFs
+python3 scripts/generate_all_books.py all
+
+# Generate all EPUBs
+python3 scripts/generate_all_epubs.py all
+
+# Generate a single book (e.g., Book 1)
+python3 scripts/generate_all_books.py 1
+python3 scripts/generate_all_epubs.py 1
 ```
 
-### Why AI + Human Collaboration?
-
-- **AI strength**: Breadth. No human can hold Aristotle, the Buddha, Kahneman, Gottman, and Csikszentmihalyi in working memory simultaneously. An LLM can synthesize across all of them.
-- **Human strength**: Depth, taste, and lived experience. A human knows when advice sounds good on paper but fails at 2am with a crying baby. A human knows when "practice gratitude" is wisdom and when it's a platitude.
-- **Together**: A synthesis neither could produce alone.
-
 ---
 
-## 🌏 Bilingual: English + 中文
+## Project Structure
 
-The book is published in full in both English and Chinese — not as a mechanical translation, but as a culturally adapted edition. Chinese philosophical concepts (乐, 逍遥, 修身) are woven naturally into the Chinese edition rather than awkwardly transliterated. Western concepts are explained with context appropriate for Chinese-speaking readers.
-
-| Edition | File | Size |
-|---------|------|------|
-| 🇬🇧 English | [`The_Art_of_a_Life_Well_Lived_EN.pdf`](./The_Art_of_a_Life_Well_Lived_EN.pdf) | ~400 KB |
-| 🇨🇳 中文 | [`The_Art_of_a_Life_Well_Lived_ZH.pdf`](./The_Art_of_a_Life_Well_Lived_ZH.pdf) | ~760 KB |
-
----
-
-## 🚀 Roadmap
-
-- [x] **v0.1** — Philosophy edition: 10,000 words, 12 chapters, bilingual PDF
-- [x] Cover page + Table of Contents
-- [ ] **v0.2** — Playbook edition: Add "The Practice" sections with actionable protocols to every chapter
-- [ ] **v0.3** — New chapters: *Learning — The Meta-Skill* and *Parenting & Family*
-- [ ] **v0.4** — Major expansion of Health (exercise programs, meal prep, sleep protocols) and Money (compound interest math, index funds, salary negotiation scripts)
-- [ ] **v1.0** — Complete life manual: ~20,000 words, 16 chapters, fully actionable
-- [ ] Interactive web version with self-assessment tools
-- [ ] Audio edition
-- [ ] Community contributions: reader-submitted practices and case studies
-
----
-
-## 📖 A Taste: Opening Lines
-
-> *This book was born from a simple observation: despite living in the most prosperous era in human history, most people feel neither truly happy nor genuinely successful. We have more information than ever, yet less wisdom. More connections, yet more loneliness. More choices, yet more anxiety.*
->
-> *Something is missing.*
-
-> *Here is the key insight that most people get backwards: **Happiness is not the result of success. Happiness is the foundation of success.***
-
-> *The question is not whether you know these things. The question is whether you will live them.*
-
----
-
-## 🤝 Contributing
-
-This is a living document. Contributions are welcome:
-
-- **Researchers**: Spot a misrepresented finding? Open an issue.
-- **Practitioners**: Have a protocol that works? Submit a PR to the Practice sections.
-- **Translators**: Want to add a third language? Fork and go.
-- **Readers**: Found a passage that changed your behavior? Share your story in Discussions.
-
----
-
-## 📄 License
-
-This work is licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
-
-You are free to share and adapt this work for non-commercial purposes, with appropriate credit.
-
----
-
-## Citation
-
-If you reference this work in academic or professional contexts:
-
-```bibtex
-@book{ai_life_well_lived_2025,
-  title     = {The Art of a Life Well Lived: An AI-Synthesized, Evidence-Based Guide to Human Flourishing},
-  author    = {Liqiang Xiao, Claude},
-  year      = {2026},
-  url       = {https://github.com/lqxiao/winning-life},
-  note      = {Open-source, bilingual (English/Chinese), continuously updated}
-}
 ```
+winning-life-book/
+├── src/books/
+│   ├── book01_health/{en,zh}/full_{en,zh}.md
+│   ├── book02_learning/{en,zh}/full_{en,zh}.md
+│   ├── ...
+│   └── book10_philosophy/{en,zh}/full_{en,zh}.md
+├── output/                          # Generated PDFs + EPUBs
+├── scripts/
+│   ├── generate_all_books.py        # Markdown → PDF
+│   └── generate_all_epubs.py        # Markdown → EPUB
+└── README.md
+```
+
+---
+
+## Contributing
+
+This is a living project. Contributions welcome:
+
+- **Found a factual error?** Open an issue with the citation.
+- **Have a better protocol?** Submit a PR with research backing.
+- **Want to add a language?** Fork and go.
+- **Spot outdated research?** Let us know — science evolves.
+
+---
+
+## License
+
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — Free to share and adapt for non-commercial use, with credit.
 
 ---
 
 <div align="center">
 
 *"The best time to plant a tree was twenty years ago. The second best time is now."*
-— Chinese Proverb
 
-**Start reading. Start living.**
-
-[![English PDF](https://img.shields.io/badge/📄_Read_Now_(English)-blue?style=for-the-badge)](./The_Art_of_a_Life_Well_Lived_EN.pdf)
-[![Chinese PDF](https://img.shields.io/badge/📄_立即阅读_(中文)-red?style=for-the-badge)](./The_Art_of_a_Life_Well_Lived_ZH.pdf)
+**AI did the reading. Now it teaches you. Your turn to live it.**
 
 </div>
