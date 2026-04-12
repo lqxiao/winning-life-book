@@ -85,7 +85,7 @@ def md_to_pdf(md_path, pdf_path, lang='en', title_en='', title_zh='', subtitle_e
     html_body = markdown.markdown(md_content, extensions=['extra', 'smarty', 'toc', 'tables'])
 
     if lang == 'zh':
-        font_family = "'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Micro Hei', sans-serif"
+        font_family = "'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'WenQuanYi Micro Hei', sans-serif"
         title_text = title_zh
         subtitle_text = subtitle_zh
         series_label = SERIES_LABEL_ZH
